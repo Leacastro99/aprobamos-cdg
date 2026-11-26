@@ -36,6 +36,13 @@ export const SUBJECTS = [
         author: 'L.C.',
         description: 'Ciclos y NOF, balance corto, ratios, WACC y EVA, CMV, costeo estándar, pronósticos y análisis marginal. Teoría, V/F y 23 ejercicios resueltos.',
         htmlFile: './control-de-gestion-2do-parcial.html'
+      },
+      {
+        id: 'las-5-masas-patrimoniales',
+        title: 'Las 5 Masas Patrimoniales',
+        author: 'M.A.',
+        description: '2º parcial (cátedra Pelaccini): balance consolidado interactivo, NOF, FM, ST, ratios, 75 fórmulas con glosario, teoría de 14 unidades y 66 preguntas de examen.',
+        htmlFile: './control-gestion-las-5-masas-patrimoniales.html'
       }
     ]
   },
