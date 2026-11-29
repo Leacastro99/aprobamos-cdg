@@ -200,6 +200,13 @@ export const SUBJECTS = [
         title: '2do Parcial',
         description: 'Mecanizado, tratamientos superficiales, utilajes y plásticos. Ejercicios y teoría ordenados por frecuencia.',
         htmlFile: './procesos-industriales-2do-parcial.html'
+      },
+      {
+        id: 'guia-final',
+        title: 'Guía para el Final',
+        author: 'S.G.',
+        description: 'Práctica + Oral (Final 2026): 16 temas con fórmulas y calculadoras interactivas, teoría de las 8 unidades, 32 orales, 125 preguntas a desarrollar y entrenador V/F (143 ítems).',
+        htmlFile: './procesos-industriales-final-2026.html'
       }
     ]
   },
