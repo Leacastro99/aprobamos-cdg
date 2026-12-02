@@ -235,6 +235,24 @@ export const SUBJECTS = [
       }
     ]
   },
+  {
+    id: 'mecanica-fluidos',
+    name: 'Mecánica de los Fluidos',
+    shortName: 'MdF',
+    description: 'Guías de estudio interactivo.',
+    color: '#06b6d4',
+    accentColor: '#3b82f6',
+    icon: 'Droplets',
+    guides: [
+      {
+        id: '1er-parcial',
+        title: '1er Parcial',
+        author: 'L.C.',
+        description: 'Viscosidad, manometría, fuerzas sobre superficies planas y curvas, flotación, estabilidad y equilibrio relativo. 50 ejercicios resueltos paso a paso y 11 preguntas teóricas ordenados como FULL RESUELTOS, con capturas de parciales, esquemas y animaciones.',
+        htmlFile: './mecanica-fluidos-1er-parcial.html'
+      }
+    ]
+  },
 ];
 
 /**
