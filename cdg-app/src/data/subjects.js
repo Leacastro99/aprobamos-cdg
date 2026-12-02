@@ -147,8 +147,8 @@ export const SUBJECTS = [
         id: '2do-parcial-guia-maestra',
         title: '2do Parcial — Guía Maestra',
         author: 'S.G.',
-        description: 'Teoría de filminas, 207 preguntas y 60 diagramas técnicos oficiales (U3, U4, U5, U6, U7.5, U11 y U12).',
-        htmlFile: './guia-2do-parcial-manmat.html#U4'
+        description: 'Último parcial Nov 2026 (11 preg.), práctica TP4 paso a paso, fórmulas clave, teoría de filminas, 208 preguntas y 76 diagramas técnicos (U3, U4, U5, U6, U7.5, U11 y U12).',
+        htmlFile: './guia-2do-parcial-manmat.html'
       },
       {
         id: '2do-parcial-simulacros',
